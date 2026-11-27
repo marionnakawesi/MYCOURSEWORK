@@ -1,144 +1,102 @@
 * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
 body {
-    background-color: #f4f6f9;
-    color: #2d3748;
-    line-height: 1.6;
-    display: flex;
-    flex-direction: column;
-    min-height: 100vh;
+  /* Realistic high-resolution workspace/nature background image with a dark tint for readability */
+  background: linear-gradient(rgba(15, 23, 42, 0.72), rgba(15, 23, 42, 0.72)),
+              url('https://images.pexels.com/photos/27731740/pexels-photo-27731740.jpeg?cs=srgb&dl=pexels-lisa-albers-1641847152-27731740.jpg&fm=jpg') no-repeat center center/cover;
+  min-height: 100vh;
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
 }
 
-.container {
-    width: 90%;
-    max-width: 1100px;
-    margin: 0 auto;
+/* Navigation Bar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.2rem 5%;
+  background: rgba(0, 0, 0, 0.45);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
 }
 
-/* Header & Navigation */
-header {
-    background: linear-gradient(135deg, #1e293b, #0f172a);
-    color: #ffffff;
-    padding: 2.5rem 0 1.5rem;
-    text-align: center;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+.logo {
+  font-size: 1.4rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
 }
 
-header h1 {
-    font-size: 2.2rem;
-    margin-bottom: 0.4rem;
-    letter-spacing: 0.5px;
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
 }
 
-header p {
-    color: #cbd5e1;
-    font-size: 1rem;
-    margin-bottom: 1.5rem;
+.nav-links a {
+  color: #e2e8f0;
+  text-decoration: none;
+  font-size: 0.95rem;
+  font-weight: 500;
+  transition: color 0.25s ease;
 }
 
-nav {
-    display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 0.75rem;
+.nav-links a:hover,
+.nav-links a.active {
+  color: #38bdf8;
 }
 
-nav a {
-    color: #e2e8f0;
-    text-decoration: none;
-    padding: 0.5rem 1rem;
-    border-radius: 6px;
-    font-weight: 500;
-    transition: background-color 0.2s ease, color 0.2s ease;
+/* Hero Section */
+.hero {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 2rem;
 }
 
-nav a:hover,
-nav a.active {
-    background-color: #3b82f6;
-    color: #ffffff;
+.hero-content {
+  max-width: 720px;
 }
 
-/* Main Content */
-main {
-    flex: 1;
-    padding: 3rem 0;
+.hero-content h1 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  letter-spacing: -0.5px;
 }
 
-.intro {
-    text-align: center;
-    margin-bottom: 2.5rem;
+.hero-content p {
+  font-size: 1.15rem;
+  color: #cbd5e1;
+  margin-bottom: 2.2rem;
+  line-height: 1.6;
 }
 
-.intro h2 {
-    font-size: 1.75rem;
-    color: #1e293b;
-    margin-bottom: 0.5rem;
-}
-
-.intro p {
-    color: #64748b;
-}
-
-/* Project Cards Grid */
-.project-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-    gap: 1.5rem;
-}
-
-.card {
-    background: #ffffff;
-    border-radius: 10px;
-    padding: 1.75rem;
-    text-decoration: none;
-    color: inherit;
-    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
-    border: 1px solid #e2e8f0;
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-    transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
-}
-
-.card:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 12px 20px rgba(0, 0, 0, 0.08);
-    border-color: #3b82f6;
-}
-
-.card h3 {
-    font-size: 1.25rem;
-    color: #0f172a;
-    margin-bottom: 0.6rem;
-}
-
-.card p {
-    color: #475569;
-    font-size: 0.95rem;
-    margin-bottom: 1.25rem;
+/* Project Link Buttons */
+.project-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
 }
 
 .btn {
-    color: #2563eb;
-    font-weight: 600;
-    font-size: 0.95rem;
+  padding: 0.8rem 1.5rem;
+  background-color: #0284c7;
+  color: #ffffff;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: 600;
+  transition: background-color 0.25s ease, transform 0.2s ease;
 }
 
-.card:hover .btn {
-    text-decoration: underline;
-}
-
-/* Footer */
-footer {
-    background-color: #1e293b;
-    color: #94a3b8;
-    text-align: center;
-    padding: 1.25rem 0;
-    font-size: 0.9rem;
-    margin-top: auto;
+.btn:hover {
+  background-color: #0369a1;
+  transform: translateY(-2px);
 }
